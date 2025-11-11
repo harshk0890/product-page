@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Luxury BR 05 Chrono Grey Steel & Gold 42 mm</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- NAVBAR -->
+<header class="navbar">
+  <a href="#" class="nav-brand">
+    <span class="nav-logo">⌚</span>
+    <span class="nav-name">BR Watches</span>
+  </a>
+
+  <nav class="nav-links">
+    <a href="#">Home</a>
+    <a href="#">Collections</a>
+    <a href="#">Men</a>
+    <a href="#">Women</a>
+    <a href="#">Support</a>
+  </nav>
+
+  <div class="nav-actions">
+    <button class="btn-ghost nav-icon">❤️</button>
+    <button class="btn-ghost nav-icon">🛒</button>
+  </div>
+
+  <button id="navToggle" class="nav-toggle">☰</button>
+</header>
+
+
+  <!-- Background Glow -->
+  <div class="ambient-glow"></div>
+
+  <!-- Background Particles -->
+  <canvas id="particles"></canvas>
+
+  <div class="page-shell">
+    <main class="product-page-container">
+
+      <!-- GALLERY -->
+      <section class="product-gallery">
+        <div class="main-image-wrapper">
+          <img id="mainProductImage" src="images/image1.avif" alt="Luxury Watch">
+        </div>
+
+        <div class="thumbnail-gallery" id="thumbnailContainer">
+          <!-- Thumbnails inserted by JS -->
+        </div>
+      </section>
+
+      <!-- DETAILS -->
+      <section class="product-details">
+        <h1 class="product-title">
+          Luxury BR 05 Chrono Grey Steel & Gold 42 mm<br>
+          BR05C-RTH-STPG/SSG
+        </h1>
+
+        <div class="product-price">
+          <span class="current-price">$249.99</span>
+          <span class="old-price">$299.99</span>
+          <span class="discount-badge">20% OFF</span>
+        </div>
+
+        <p class="product-description">
+          Swiss precision • Sapphire crystal display • 50m water resistance • Crafted in stainless steel.
+        </p>
+
+        <div class="product-options">
+
+          <!-- COLOR PICKER -->
+          <div class="option-group">
+            <label class="label">Color</label>
+            <div class="color-options">
+              <button class="color-option" style="--swatch:#3A3A3D" data-color="black"></button>
+              <button class="color-option active" style="--swatch:#D0D4D9" data-color="silver"></button>
+              <button class="color-option" style="--swatch:#D6A77D" data-color="gold"></button>
+            </div>
+          </div>
+
+          <!-- SIZE -->
+          <div class="option-group">
+            <label class="label">Size</label>
+            <div class="size-options">
+              <button class="chip active" data-size="standard">Standard</button>
+              <button class="chip" data-size="compact">Compact</button>
+            </div>
+          </div>
+
+          <!-- QUANTITY -->
+          <div class="option-group">
+            <label class="label">Quantity</label>
+            <div class="quantity-selector">
+              <button id="decreaseQuantity" class="qty-btn">−</button>
+              <input id="quantity" type="text" value="1" min="1" max="10" readonly>
+              <button id="increaseQuantity" class="qty-btn">＋</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- ACTION BUTTONS -->
+        <div class="product-actions">
+          <button class="btn btn-primary btn-lg" id="addToCart">🛒 Add to Cart</button>
+          <button class="btn btn-success btn-lg" id="buyNow">⚡ Buy Now</button>
+          <button class="btn btn-outline btn-square" id="wishlistBtn">♥</button>
+        </div>
+
+        <div class="shipping-info">
+          <p><strong>Free Delivery:</strong> 3–5 Days</p>
+          <p><strong>Stock:</strong> Available</p>
+        </div>
+
+      </section>
+    </main>
+  </div>
+
+  <div id="toast" class="toast"></div>
+  <script src="script.js"></script>
+  <footer class="site-footer">
+  <div class="footer-container">
+
+    <div class="footer-brand">
+      <h2 class="footer-logo">Luxury Watches Co.</h2>
+      <p class="footer-tagline">Timeless craftsmanship & modern style</p>
+    </div>
+
+    <div class="footer-links">
+      <div class="footer-column">
+        <h3>Shop</h3>
+        <ul>
+          <li><a href="#">All Watches</a></li>
+          <li><a href="#">New Arrivals</a></li>
+          <li><a href="#">Best Sellers</a></li>
+          <li><a href="#">Limited Editions</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h3>Support</h3>
+        <ul>
+          <li><a href="#">Help Center</a></li>
+          <li><a href="#">Shipping & Returns</a></li>
+          <li><a href="#">Warranty Policy</a></li>
+          <li><a href="#">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h3>Company</h3>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Press</a></li>
+          <li><a href="#">Blog</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column social">
+        <h3>Follow Us</h3>
+        <ul class="social-icons">
+          <li><a href="#" aria-label="Instagram">IG</a></li>
+          <li><a href="#" aria-label="Facebook">FB</a></li>
+          <li><a href="#" aria-label="Twitter">TW</a></li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Luxury Watches Co. All rights reserved.</p>
+    <p><a href="#">Privacy Policy</a> | <a href="#">Terms of Use</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
